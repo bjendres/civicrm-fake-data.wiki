@@ -2,7 +2,7 @@
 
 Wer sich für [CiviCRM](http://civicrm.org/) interessiert, wird früher oder später eine Installation zum ausprobieren und demonstrieren haben wollen. Eine leere Installation hat jedoch keinerlei Musterdaten, so dass man das volle Potential kaum erfahren kann. Die meisten Musterdaten-Generatoren erzeugen keine CiviCRM-spezifischen Daten, gar nicht erst zu reden dass sie ja auch auf Deutsch sein sollten...
 
-Dafür stellen wir von der [Systopia Orgnisationsberatung](http://www.systopia.de) hier ein Skript zur Verfügung, das eine beliebig große und konfigurierbare Menge von Datensätzen erzeugen kann. Diese kann man dann einfach über die CiviCRM Import-Funktionen ins System einspielen.
+Dafür stellen wir von der [SYSTOPIA Organisationsberatung](http://www.systopia.de) hier ein Skript zur Verfügung, das eine beliebig große und konfigurierbare Menge von Datensätzen erzeugen kann. Diese kann man dann einfach über die CiviCRM Import-Funktionen ins System einspielen.
 
 ## Anleitung
 ### Generierung
@@ -61,4 +61,4 @@ Diese sind auch in dieser Reihenfolge in CiviCRM zu importieren:
 ## Technisches
 Das Kernstück ist ein sehr einfaches, [Ruby basiertes](http://www.ruby-lang.org/de/) Skript, dass Benjamin Curtis' [faker Ruby Bibliothek](http://faker.rubyforge.org/) anspricht. Das Skript stellen wir unter der **TODO** Lizenz frei zur Verfügung. Wir geben natürlich keinerlei Garantie bezüglich des Skriptes, und wir raten _dringend_, vor dem Datenimport ein Backup zu machen.
 
-Falls es Erweiterungswünsche oder Fehlerberichte gibt, können Sie gerne ein [Ticket eröffnen](https://github.com/systopia/civicrm-fake-data/issues), oder uns über die [Systopia Webseite](http://www.systopia.de) kontaktieren.
+Falls es Erweiterungswünsche oder Fehlerberichte gibt, können Sie gerne ein [Ticket eröffnen](https://github.com/systopia/civicrm-fake-data/issues), oder uns über die [SYSTOPIA Webseite](http://www.systopia.de) kontaktieren.
