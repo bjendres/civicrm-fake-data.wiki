@@ -66,7 +66,7 @@ Diese sind auch in dieser Reihenfolge in CiviCRM zu importieren:
   1. Datenquelle: "CSV" (Standard)
   2. Die erste Zeile enthält Spaltennamen: aktiviert
   3. Kontaktart: "Organisation"
-  4. Doubletten: "überspringen" (Standard)
+  4. Doubletten: "Kein Check auf Doubletten"
   5. Import Feldertrennzeichen: "," (Standard)
   5. Datumsformat: "yyyy-mm-dd" (Standard)
 
