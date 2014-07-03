@@ -88,6 +88,7 @@ Diese sind auch in dieser Reihenfolge in CiviCRM zu importieren:
   
   Auch hier sollte die Feldzuordnung anhand der Spaltennamen offensichtlich sein.
 
+**Beachte**: um deutsche Fake-Daten zu importieren müssen zuvor die deutschen Sprachpakete installiert und Deutsch als Standard-Sprache festgelegt worden sein.
 
 ## Technisches
 Das Kernstück ist ein sehr einfaches, [Ruby basiertes](http://www.ruby-lang.org/de/) Skript, dass Benjamin Curtis' [faker Ruby Bibliothek](http://faker.rubyforge.org/) anspricht. Das Skript stellen wir unter der [AGPL Lizenz](http://www.gnu.org/licenses/agpl-3.0.html) frei zur Verfügung. Wir geben natürlich keinerlei Garantie bezüglich des Skriptes, und wir raten _dringend_, vor dem Datenimport ein Backup zu machen.
