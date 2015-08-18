@@ -43,7 +43,7 @@ Es gibt eine Reihe von Parametern im Skript, die sich je nach Anforderung der De
 **Iteressantes am Rande**: Über die Einstellung `Faker::Config.locale` lassen sich auch Musterdaten in anderen Sprachen erzeugen.
 
 ### <a name="Import" />Import
-Sie sollten jetzt 4 Dateien haben:
+Sie sollten jetzt 4 Dateien haben (falls die Dateien rotiert wurden sind es entsprechend mehr):
 
 1. `contacts.csv`
 2. `organisations.csv`
