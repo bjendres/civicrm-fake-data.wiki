@@ -28,6 +28,7 @@ Es gibt eine Reihe von Parametern im Skript, die sich je nach Anforderung der De
 
 <table>
 <tr><td><b>Parameter</b><td><b>Wertebereich</b><td><b>Beschreibung</b></tr>
+<tr><td>$max_entries_per_file<td>Integer<td>Anzahl der Einträge, nach denen eine Datei rotiert wird</tr>
 <tr><td>$contact_count<td>Integer<td>Anzahl der zu generierenden Individual-Kontakte</tr>
 <tr><td>$organization_count<td>Integer<td>Anzahl der zu generierenden Organisations-Kontakte</tr>
 <tr><td>$contribution_member<td>[0..1]<td>Anteil der Individual-Kontakte, die Mitglieder sein sollen.</tr>
